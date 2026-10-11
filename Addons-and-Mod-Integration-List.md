@@ -1,8 +1,10 @@
 This is a list of most addons and integration for Tinkers' Construct 2 or Tinkers' Antique for 1.12.2.
 
 ## Mod Integration
-These mods add Tinkers' Construct integration and will .
+These mods add Tinkers' Construct integration automatically when Tinkers' Construct or Tinkers' Antique is installed. Consult **Materials and You** in the game for information about stats and traits.
+
+Armor materials and traits also require Construct's Armory or Antique Armory to be installed. Consult **Materials and You - Armory Addendum** in the game for information about stats and traits.
 
 | Mod Name | Features | Notes |
 |:-------------:|:-------------------:|:---------------:|
-| [Fish's Undead Rising](https://www.curseforge.com/minecraft/mc-mods/fishs-undead-rising) | New Materials: **Ancient Amber, Black Feather, Cactus Thorn, Chitin, Curseweave Fabric, Ectoplasm, Holy Sludge, Hyphae, Molten Meat, Mossy Stick, Poison Stinger, Scythe Claw, Vespa Carapace**        | Integration can optionally be disabled in **Fishs_Undead_Rising.cfg** |
+| [Fish's Undead Rising](https://www.curseforge.com/minecraft/mc-mods/fishs-undead-rising) | **Tool and Bow Materials:** Ancient Amber, Chitin, Ectoplasm, Holy Sludge, Molten Meat, Scythe Claw, and Vespa Carapace <br><br> **Bowstring Materials**: Curseweave Fabric and Hyphae <br><br> **Arrow Shaft Materials:** Cactus Thorn, Mossy Stick, and Poison Stinger <br><br> **Fletching Materials:** Black Feather <br><br> **Armor Materials:** Ancient Amber, Chitin, Ectoplasm, Holy Sludge, Molten Meat, Scythe Claw, and Vespa Carapace <br><br> **Tool Traits:** Amber Pharaoh, Broodmother, Famine, and Unholy Touch <br><br> **Armor Traits:** Amber Pharaoh, Broodmother, Feeding Frenzy, Unholy Aura, and Vespa's Ward | Integration can optionally be disabled in **Fishs_Undead_Rising.cfg** |
