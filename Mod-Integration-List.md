@@ -1,6 +1,3 @@
-This is a list of most addons and integration for Tinkers' Construct 2 or Tinkers' Antique for 1.12.2.
-
-## Mod Integration
 These mods add Tinkers' Construct integration automatically when Tinkers' Construct or Tinkers' Antique is installed. Consult **Materials and You** for more information about stats and traits.
 
 Armor materials and traits also require Construct's Armory or Antique Armory to be installed. Consult **Materials and You - Armory Addendum** for more information about stats and traits.
